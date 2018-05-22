@@ -20,3 +20,13 @@ J. Farrell, D. Saunders, J. Cuppitt, B. Wandell
 Chiba Conference on Multispectral Imaging, 1999
 
 ## Applications
+
+[Computational multispectral flash](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7951479) H. Blasinski and J. Farrell, IEEE International Conference on Computational Photography ICCP, Stanford, CA May 12, 2017
+
+[Multispectral imaging of tissue ablation](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7493283&newsearch=true&queryText=blasinski)
+H. Blasinski, J. Caves, J. Farrell, B. Wandell and P. Wang
+IEEE International Symposium on Biomedical Imaging: From Nano to Macro, Prague, April 2016
+
+[Visualization of heart wall tissue](https://www.google.com/patents/US20150099979)
+J. Caves, P. J. Wang, J. E. Farrell, B. A. Wandell and H. Blasinski
+US Patent Application 14/509,923, 2014
