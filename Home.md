@@ -1,4 +1,7 @@
 Welcome to the isetmultispectral wiki!
 
-We promise to add documentation and links to data we collected using the software tools this summer.
+This repository includes the code that we used for capturing and analyzing multispectral and hyperspectral imaging data. 
+The data can be found at http://www.imageval.com/scene-database/
+
+We will provide more information on this wiki page soon.
 
