@@ -1,7 +1,7 @@
 References 
 Below are links to papers that describe the methodology that we used to collect hyperspectral and multispectral image data and links to papers that describe how we used the data in various applications
 
-## # Methodology and Data Collection
+## Methodology and Data Collection
 
 [A collection of hyperspectral images for imaging systems research](http://scien.stanford.edu/jfsite/Papers/ImageCapture/2013_HyperspectralImagingDatabase.pdf)
 T. Skauli and J. Farrell
