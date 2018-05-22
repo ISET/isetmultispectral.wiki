@@ -30,3 +30,7 @@ IEEE International Symposium on Biomedical Imaging: From Nano to Macro, Prague, 
 [Visualization of heart wall tissue](https://www.google.com/patents/US20150099979)
 J. Caves, P. J. Wang, J. E. Farrell, B. A. Wandell and H. Blasinski
 US Patent Application 14/509,923, 2014
+
+[Design, Simulation and Evaluation of Imaging Oximeter](http://scien.stanford.edu/jfsite/Papers/ImageCapture/SPIE%20paper%208660-10.pdf)
+S. Dai, Y. Tian, J. Farrell
+Proc. SPIE 8660, Digital Photography IX, 86600B (February 4, 2013)
